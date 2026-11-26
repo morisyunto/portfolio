@@ -138,6 +138,16 @@ a {
   padding: 80px 24px;
 }
 
+/* 大きな長方形の一部だけを背景に見せます。 */
+.works-section,
+#skills,
+.details-section {
+  background-image: url("images/rectangle-background.svg");
+  background-size: max(100%, 760px) auto;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 .section-inner {
   max-width: 1080px;
   margin: 0 auto;
@@ -210,6 +220,14 @@ p {
 /* 自己紹介 */
 .hero {
   background-color: var(--light-color);
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      rgba(83, 107, 87, 0.05) 0,
+      rgba(83, 107, 87, 0.05) 1px,
+      transparent 1px,
+      transparent 24px
+    );
 }
 
 .hero-layout {
@@ -351,6 +369,11 @@ a.work-image {
     linear-gradient(#ffffff 0 0) 50% 50% / 68% 24% no-repeat,
     linear-gradient(135deg, #d7ead7, #f6f6f2);
   background-size: cover;
+}
+
+.work-image-full img {
+  object-fit: contain;
+  background-color: #f7f7f7;
 }
 
 .work-image-graphic img {
